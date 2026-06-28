@@ -1,0 +1,9 @@
+.env
+__pycache__/
+venv/
+*.pyc
+
+# Do not push large models or databases to GitHub
+models/
+chroma_db/
+bm25_index.pkl
